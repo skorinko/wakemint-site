@@ -1,0 +1,49 @@
+---js
+{
+  permalink: "/",
+  schema: ["home"],
+  placement: "home",
+  title: "Wakemint: Paddle sales and revenue in your Mac menu bar",
+  ogTitle: "Wakemint",
+  description: "Wakemint shows Paddle sellers their sales as they happen and revenue at a glance, in the Mac menu bar, in widgets and on iPhone and iPad.",
+  eleventyComputed: { faqItems: (d) => d.faq.slice(0, 4) },
+}
+---
+<section class="hero">
+  <img class="icon" src="/assets/icon.png" alt="Wakemint app icon" width="128" height="128">
+  <h1>Your business, waking up.</h1>
+  <p class="lead">Wakemint puts today's Paddle revenue in your Mac menu bar, with sales as they happen, a pace line against a typical day and a calm read on the numbers that matter.</p>
+  <div class="ctas">
+    <a class="cta" href="/download" data-track="download" data-placement="home_hero">Download for Mac</a>
+  </div>
+  <p class="note">Version {{ site.version }} · macOS {{ site.minMacOS }} or later · Apple silicon and Intel · notarized by Apple · updates itself</p>
+</section>
+
+<section class="features">
+  <div class="card"><h3>Today, in the menu bar</h3><p>Today's revenue sits next to the clock, and the coin lights up when a sale lands.</p></div>
+  <div class="card"><h3>The numbers that matter</h3><p>Revenue, MRR, subscribers, refunds and top products, all from your own Paddle account.</p></div>
+  <div class="card"><h3>Problems you can fix</h3><p>A heads-up when payments fail, with the amount at risk, so you can follow up.</p></div>
+  <div class="card"><h3>Widgets everywhere</h3><p>On your Mac desktop, iPhone and iPad Home Screen and Lock Screen.</p></div>
+  <div class="card"><h3>Private by design</h3><p>Your key stays in your Keychain. No servers, no tracking in the app.</p></div>
+  <div class="card"><h3>Mac, iPhone and iPad</h3><p>Connect once and your accounts follow you through iCloud.</p></div>
+</section>
+
+<h2 class="section">How it works</h2>
+<ol class="steps">
+  <li>Create a read-only API key in your Paddle dashboard (Developer Tools, Authentication).</li>
+  <li>Paste it into Wakemint. It stays in your Keychain.</li>
+  <li>Wakemint reads your sales from Paddle and keeps your menu bar, widgets and notifications up to date.</li>
+</ol>
+
+<section class="card install-note">
+  <h3>Prefer the App Store?</h3>
+  <p>Wakemint is also coming to the Mac App Store and the iPhone and iPad App Store. Install one Mac version, not both: they are the same app and share your accounts. Bought Wakemint Pro on the web? Paste your license key in Wakemint, Settings, General.</p>
+</section>
+
+{% include "facts.njk" %}
+
+<h2 class="section">Questions</h2>
+{% include "faq.njk" %}
+<p class="center"><a href="/faq/">All questions</a></p>
+
+{% include "band.njk" %}

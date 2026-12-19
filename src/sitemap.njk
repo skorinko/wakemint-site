@@ -1,0 +1,16 @@
+---
+permalink: /sitemap.xml
+layout: false
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in collections.all | sort(false, false, "url") %}
+{%- if not p.data.noindex and p.url and p.url.endsWith("/") %}
+  <url>
+    <loc>{{ p.url | absolute }}</loc>
+    <lastmod>{{ (p.data.updated or site.versionDate) | isoDate }}</lastmod>
+  </url>
+{%- endif %}
+{%- endfor %}
+</urlset>

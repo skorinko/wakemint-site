@@ -1,0 +1,21 @@
+---js
+{
+  permalink: "/faq/",
+  schema: ["app", "faq"],
+  placement: "faq",
+  updated: "2026-12-19",
+  title: "Wakemint FAQ: questions about the Paddle sales app",
+  description: "Answers about Wakemint: privacy, Paddle API keys, devices, how revenue is counted, and App Store or download.",
+  crumbs: [{ name: "FAQ" }],
+  eleventyComputed: { faqItems: (d) => d.faq },
+}
+---
+<article class="doc">
+  <h1>Frequently asked questions</h1>
+  <p class="answer">{{ site.oneLiner }}</p>
+  {% include "faq.njk" %}
+  <p class="updated">Last updated: {{ updated | localDate }}</p>
+</article>
+
+{% include "facts.njk" %}
+{% include "band.njk" %}

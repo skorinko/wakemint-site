@@ -1,0 +1,27 @@
+---
+permalink: /llms.txt
+layout: false
+eleventyExcludeFromCollections: true
+---
+# Wakemint
+
+> {{ site.oneLiner }} It reads the seller's own Paddle Billing account with a read-only API key kept in the Keychain; the app has no server and sends no analytics. Requires macOS {{ site.minMacOS }} or later, or iOS {{ site.minIOS }} or later. Current version: {{ site.version }}.
+
+Key facts:
+{%- for f in site.features %}
+- {{ f }}.
+{%- endfor %}
+- Works with Paddle Billing (including sandbox accounts), not Paddle Classic.
+- Revenue is counted after tax and Paddle's fee, from completed sales.
+- Available as a direct download from wakemint.app; App Store versions for Mac, iPhone and iPad are coming.
+
+## Pages
+- [FAQ]({{ site.url }}/faq/): privacy, API keys, devices, how revenue is counted
+- [Support]({{ site.url }}/support/): setup and troubleshooting
+- [Release notes]({{ site.url }}/changelog/)
+
+## Optional
+- [Full text of the main pages]({{ site.url }}/llms-full.txt)
+- [Privacy policy]({{ site.url }}/privacy/)
+- [Terms]({{ site.url }}/terms/)
+- [Refund policy]({{ site.url }}/refunds/)

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  {%- if noindex %}
+  <meta name="robots" content="noindex">
+  {%- else %}
+  <link rel="canonical" href="{{ page.url | absolute }}">
+  {%- endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wakemint">
+  <meta property="og:title" content="{{ ogTitle or title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ page.url | absolute }}">
+  <meta property="og:image" content="{{ site.url }}/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="me" href="https://mastodon.social/@skorinko">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Wakemint" href="/feed.xml">
+  <link rel="stylesheet" href="/assets/style.css?v=1">
+  <script defer src="/assets/analytics.js?v=1"></script>
+  {{ { title: title, description: description, url: page.url, schema: schema, faq: faqItems, crumbs: crumbs, updated: updated } | jsonld | safe }}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="34" height="34">Wakemint</a>
+      <nav aria-label="Main">
+        <a href="/faq/">FAQ</a>
+        <a href="/changelog/">What's new</a>
+        <a href="/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    {%- if crumbs %}
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{% for c in crumbs %} › {% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span aria-current="page">{{ c.name }}</span>{% endif %}{% endfor %}</nav>
+    {%- endif %}
+    {{ content | safe }}
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="/">Home</a>
+        <a href="/faq/">FAQ</a>
+        <a href="/support/">Support</a>
+        <a href="/changelog/">What's new</a>
+        <a href="/terms/">Terms</a>
+        <a href="/refunds/">Refunds</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a>
+      </div>
+      <span class="copy">© 2026 {{ site.author }}</span>
+    </div>
+  </footer>
+</body>
+</html>

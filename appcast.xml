@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sparkle appcast for the direct-download Mac build (plan step 4.12).
+     Add one <item> per release: scripts/build-direct.sh prints the sparkle:edSignature
+     and length for the new DMG. Served at https://wakemint.app/appcast.xml. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Wakemint</title>
+    <link>https://wakemint.app/appcast.xml</link>
+    <description>Wakemint for Mac updates</description>
+    <language>en</language>
+    <!--
+    <item>
+      <title>Version 0.1.0</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://downloads.wakemint.app/Wakemint-0.1.0.dmg" type="application/octet-stream"
+                 sparkle:edSignature="SIGNATURE" length="LENGTH"/>
+    </item>
+    -->
+  </channel>
+</rss>

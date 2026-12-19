@@ -1,0 +1,17 @@
+---
+permalink: /changelog/
+title: "What's New in Wakemint: Release Notes"
+description: "Release notes for Wakemint for Mac: every version and what changed."
+crumbs: [{ name: "What's new" }]
+---
+<article class="doc">
+  <h1>What's new in Wakemint</h1>
+  <p class="answer">Wakemint {{ site.version }} is the current version{% if releases.length %}, released {{ site.versionDate | localDate }}{% endif %}. The version downloaded from wakemint.app updates itself; the App Store version is updated by the App Store. Subscribe with the <a href="/feed.xml">RSS feed</a>.</p>
+  {%- for r in releases %}
+  <section id="v{{ r.version }}">
+    <h2>Wakemint {{ r.version }}</h2>
+    <p class="updated"><time datetime="{{ r.date | isoDate }}">{{ r.date | localDate }}</time></p>
+    {{ r.notes | safe }}
+  </section>
+  {%- endfor %}
+</article>
