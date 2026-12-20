@@ -1,17 +1,17 @@
 ---
 permalink: /privacy/
 title: "Wakemint Privacy Policy"
-description: "Wakemint reads your Paddle account on your own devices. The app has no server, no analytics and no tracking."
+description: "Wakemint reads your Paddle account on your own devices. Your Paddle data and key never reach us; the app sends only anonymous usage statistics, which you can turn off."
 ---
 <article class="doc">
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective 19 December 2026</p>
+  <p class="updated">Effective 20 December 2026</p>
 
   <div class="callout">
     <p><strong>In short:</strong> Wakemint shows your Paddle sales and revenue on your iPhone, iPad and Mac.
-      It talks to Paddle directly from your device with your own API key. The app has no server, no analytics
-      and no tracking, and the developer never receives your Paddle data or your key. This website counts visits
-      and downloads without cookies.</p>
+      It talks to Paddle directly from your device with your own API key, and the developer never receives your
+      Paddle data or your key. The app sends anonymous usage statistics, which you can turn off in Settings, and has
+      no advertising or tracking. This website counts visits and downloads without cookies.</p>
   </div>
 
   <h2>Who we are</h2>
@@ -37,8 +37,23 @@ description: "Wakemint reads your Paddle account on your own devices. The app ha
 
   <h2>What leaves your device</h2>
   <p>Requests to Paddle's API, made directly from your device with your key, and the iCloud sync described
-    above. Nothing else. Wakemint has no server, sends no analytics or usage statistics, contains no
-    advertising or tracking code, and your data is never sold or shared.</p>
+    above, and the anonymous usage statistics described below. Wakemint contains no advertising or tracking code,
+    and your data is never sold or shared.</p>
+
+  <h2>Usage statistics</h2>
+  <p>To learn which features are used and where people get stuck, the app sends anonymous usage statistics to
+    wakemint.app, which passes them to <a href="https://posthog.com/privacy">PostHog</a> in the EU. They contain a
+    random ID created on the device, the app and system version, the kind of device (iPhone, iPad or Mac), where the
+    app was installed from, whether Pro is on, and which features you use: setup steps, whether a key check worked,
+    how many accounts are connected, settings such as the theme, widgets in use, upgrade screens and purchases
+    (plan and result), and daily counts such as screens opened and refreshes. Your approximate location (country
+    and city) comes from the connection; your IP address is not kept. They never contain your Paddle key, account
+    or shop name, customers, sales, amounts or anything you type, and they are not linked to your purchase or your
+    email address.</p>
+  <p>Turn them off in Settings (on the Mac: Settings, General) with <em>Share anonymous usage statistics</em>. One
+    last message says they were turned off; then nothing more is sent and the random ID is deleted. Copies built on
+    our own computers during development send nothing; TestFlight beta versions send statistics like the released
+    app.</p>
 
   <h2>Your customers' data</h2>
   <p>Your Paddle account holds personal data about your customers. Wakemint shows it to you on your own
@@ -72,7 +87,8 @@ description: "Wakemint reads your Paddle account on your own devices. The app ha
     is not sent to us when you use the app.</p>
 
   <h2>This website</h2>
-  <p>wakemint.app uses no cookies and stores nothing in your browser. To learn which links bring visitors, it
+  <p>wakemint.app uses no cookies and stores nothing in your browser. The page that turns on Pro from a sign-in
+    link records nothing, so the link never reaches the statistics. To learn which links bring visitors, it
     records the pages you view, where you came from (the referring site and campaign tags in the link) and clicks on
     the download button. These statistics are processed for us by <a href="https://posthog.com/privacy">PostHog</a>
     in the EU. Your IP address is used to work out your approximate location and to count unique visitors per day,
@@ -86,8 +102,12 @@ description: "Wakemint reads your Paddle account on your own devices. The app ha
     following a link, so we can tell downloads by people from automated programs. To tell which website led to a
     download, wakemint.app keeps, for up to 48 hours, a code derived from the downloading network's IP address with a
     secret that changes every day, together with the link the download came from. The code can't be turned back into
-    an IP address. Your IP address isn't kept with any of this. None of it involves the app itself, which sends
-    nothing to us.</p>
+    an IP address. Your IP address isn't kept with any of this. When the app from this site first starts, it asks
+    wakemint.app which link it was downloaded from, so a later purchase can be credited to it; only that label (like
+    "reddit") goes into the app's link to the Pro page, never the random ID.</p>
+  <p>On the Pro page, the plan you pick and whether the checkout opened and finished are counted too, and the link
+    that brought you is passed to Paddle with the order, so we can tell which links lead to purchases. No name, email
+    address or payment detail is part of these statistics.</p>
 
   <h2>Children</h2>
   <p>Wakemint is a tool for businesses and collects no personal data from anyone, including children.</p>

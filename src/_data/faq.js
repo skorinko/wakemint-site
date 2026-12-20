@@ -1,7 +1,7 @@
 // Questions shown on /faq/ (all) and the home page (the first four). [question, answer HTML].
 export default [
   ["What does Wakemint do?", "Wakemint shows your Paddle business at a glance: today's revenue in the Mac menu bar, a notification when a sale lands, and revenue, MRR, subscribers, refunds and top products in the app and in widgets."],
-  ["Does Wakemint send my data anywhere?", "No. Wakemint talks to Paddle's API directly from your device with your own key. It has no server, the app sends no analytics, and the developer never sees your Paddle data or your key. The <a href=\"/privacy/\">privacy policy</a> has the details."],
+  ["Does Wakemint send my data anywhere?", "Your Paddle data doesn't. Wakemint talks to Paddle's API directly from your device with your own key, and the developer never sees your Paddle data or your key. The app sends anonymous usage statistics (which features are used, never your data), and you can turn them off in Settings. The <a href=\"/privacy/\">privacy policy</a> has the details."],
   ["What kind of Paddle API key does it need?", "A Paddle Billing API key with read permissions. Wakemint only reads; it never changes anything in your Paddle account. You can delete the key in Paddle at any time to revoke access."],
   ["Which devices does it work on?", "Mac with macOS 14 Sonoma or later, and iPhone and iPad with iOS 17 or later. Your accounts follow you between devices through iCloud."],
   ["Does it work with Paddle Classic?", "No. Wakemint works with Paddle Billing, Paddle's current platform. Sandbox accounts work too, which is handy for trying it out."],

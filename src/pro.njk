@@ -24,6 +24,7 @@
   {% if paddle.environment == "sandbox" %}<p class="small">{{ t.pro.testMode | safe }}</p>{% endif %}
 </article>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script src="/assets/pro-analytics.js?v=2"></script>
 <script>
   const config = {{ paddle | dump | safe }};
   if (config.environment === "sandbox") Paddle.Environment.set("sandbox");
