@@ -21,6 +21,7 @@ description: "Real-time sale alerts, every Paddle account and all your history. 
   {% if paddle.environment == "sandbox" %}<p class="small"><strong>Test mode:</strong> this checkout uses Paddle's sandbox. Use the card 4242 4242 4242 4242, any future date and any CVC.</p>{% endif %}
 </article>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script src="/assets/pro-analytics.js?v=1"></script>
 <script>
   const config = {{ paddle | dump | safe }};
   if (config.environment === "sandbox") Paddle.Environment.set("sandbox");
