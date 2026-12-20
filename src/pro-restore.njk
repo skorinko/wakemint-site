@@ -1,0 +1,20 @@
+---
+permalink: /pro/restore/
+title: "Turn on Wakemint Pro"
+description: "Opens Wakemint to turn on Pro on this device."
+noindex: true
+---
+<article class="doc">
+  <h1>Turn on Wakemint Pro</h1>
+  <p>If Wakemint didn't open by itself, open it from here on the device where you asked for the link.</p>
+  <p><a id="open" class="button" href="wakemint://pro/restore">Open Wakemint</a></p>
+  <p class="small">The link works once, for 15 minutes. If it has expired, ask for a new one in Wakemint: Upgrade, <em>Bought on wakemint.app? Restore it here</em>.</p>
+</article>
+<script>
+  const token = new URLSearchParams(location.search).get("token");
+  const link = document.getElementById("open");
+  if (token) {
+    link.href = "wakemint://pro/restore?token=" + encodeURIComponent(token);
+    location.href = link.href;
+  }
+</script>
