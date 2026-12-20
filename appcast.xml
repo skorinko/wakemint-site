@@ -8,6 +8,15 @@
         <description>Wakemint for Mac updates</description>
         <language>en</language>
         <item>
+            <title>Version 0.1.3</title>
+            <description><![CDATA[<p>Wakemint now speaks ten more languages: German, Spanish, French, Italian, Japanese, Korean, Portuguese and Chinese. Wakemint Pro is here, sales show card, address and invoice details, and there's a new Customers tab.</p>]]></description>
+            <pubDate>Sun, 20 Dec 2026 20:50:55 +0100</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://downloads.wakemint.app/Wakemint-0.1.3.dmg" length="9527250" type="application/octet-stream" sparkle:edSignature="4KA6LPR2CXrI2hJ189nQ9KEKjzj+DJhyQiIAldGKPmoMGjsa7g0bXSYaKc5sayduXwsm2fn2t4EgAzCbnvQQAQ=="/>
+        </item>
+        <item>
             <title>Version 0.1.2</title>
             <description><![CDATA[<p>Real-time sale alerts on your Mac and iPhone, new widgets, a sale chime and a milestone celebration. The app icon can follow your theme.</p>]]></description>
             <pubDate>Sat, 19 Dec 2026 22:21:57 +0100</pubDate>
