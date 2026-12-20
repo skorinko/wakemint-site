@@ -37,7 +37,9 @@
 
   var open = Paddle.Checkout.open;
   Paddle.Checkout.open = function (options) {
-    var attribution = window.wakemintAttribution ? window.wakemintAttribution() : {};
+    // Analytics must never stop a checkout: without attribution it opens as the page asked.
+    var attribution = {};
+    try { attribution = window.wakemintAttribution ? window.wakemintAttribution() : {}; } catch (e) { }
     return open.call(Paddle.Checkout, Object.assign({}, options, {
       customData: Object.assign({ source: "wakemint.app/pro" }, attribution, options && options.customData)
     }));
@@ -45,6 +47,6 @@
 
   document.addEventListener("click", function (e) {
     var button = e.target.closest && e.target.closest("[data-plan]");
-    if (button) capture("buy_clicked", { plan: button.getAttribute("data-plan"), placement: "pro_page" });
+    if (button) capture("buy_clicked", { plan: button.getAttribute("data-plan"), placement: "pro_page", sandbox: sandbox() });
   }, true);
 })();
