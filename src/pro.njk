@@ -1,24 +1,27 @@
----
-permalink: /pro/
-title: "Wakemint Pro"
-description: "Real-time sale alerts, every Paddle account and all your history. Monthly, yearly with a free week, or once."
+---js
+{
+  pagination: { data: "site.locales", size: 1, alias: "locale", addAllPagesToCollections: true },
+  pageKey: "pro",
+  eleventyComputed: {
+    permalink: (d) => `${d.locale.prefix}/pro/`,
+    title: (d) => (d.i18n[d.locale.code] || d.i18n.en).pro.title,
+    description: (d) => (d.i18n[d.locale.code] || d.i18n.en).pro.description,
+  },
+}
 ---
 <article class="doc pro">
-  <h1>Wakemint Pro</h1>
-  <p>Real-time sale alerts on your iPhone and Mac, every Paddle account, all your history, and month and year to date.</p>
+  <h1>{{ t.pro.h1 }}</h1>
+  <p>{{ t.pro.lead }}</p>
 
   <div class="plans">
-    <button class="plan" data-plan="monthly"><strong>Monthly</strong><span data-price="monthly">$4.99</span> a month</button>
-    <button class="plan" data-plan="yearly"><strong>Yearly</strong><span data-price="yearly">$39.99</span> a year, first week free</button>
-    <button class="plan" data-plan="lifetime"><strong>Lifetime</strong><span data-price="lifetime">$79.99</span> once</button>
+    <button class="plan" data-plan="monthly"><strong>{{ t.pro.monthly }}</strong><span data-price="monthly">$4.99</span> {{ t.pro.monthlyPer }}</button>
+    <button class="plan" data-plan="yearly"><strong>{{ t.pro.yearly }}</strong><span data-price="yearly">$39.99</span> {{ t.pro.yearlyPer }}</button>
+    <button class="plan" data-plan="lifetime"><strong>{{ t.pro.lifetime }}</strong><span data-price="lifetime">$79.99</span> {{ t.pro.lifetimePer }}</button>
   </div>
 
-  <p class="small">After paying you get an email with your license key. On iPhone, iPad and the Mac App Store
-    version, open Wakemint, tap Upgrade, then <em>Bought on wakemint.app? Restore it here</em>. In the Mac version
-    from this site, paste the key in Settings, License. Pro works on three devices.</p>
-  <p class="small">Paddle is our reseller and handles payment, tax and receipts. 14-day refunds: see the
-    <a href="/refunds/">refund policy</a>. Subscriptions renew until cancelled from your receipt email.</p>
-  {% if paddle.environment == "sandbox" %}<p class="small"><strong>Test mode:</strong> this checkout uses Paddle's sandbox. Use the card 4242 4242 4242 4242, any future date and any CVC.</p>{% endif %}
+  <p class="small">{{ t.pro.after | safe }}</p>
+  <p class="small">{{ t.pro.paddle | safe }}</p>
+  {% if paddle.environment == "sandbox" %}<p class="small">{{ t.pro.testMode | safe }}</p>{% endif %}
 </article>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 <script>
@@ -39,7 +42,7 @@ description: "Real-time sale alerts, every Paddle account and all your history. 
     button.addEventListener("click", () => {
       Paddle.Checkout.open({
         items: [{ priceId: config.prices[button.dataset.plan], quantity: 1 }],
-        settings: { displayMode: "overlay", theme: "light", successUrl: "{{ site.url }}/pro/thanks/" },
+        settings: { displayMode: "overlay", theme: "light", locale: "{{ locale.paddle }}", successUrl: "{{ site.url }}{{ locale.prefix }}/pro/thanks/" },
       });
     });
   }

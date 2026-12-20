@@ -1,0 +1,213 @@
+{
+  "skip": "跳到內文",
+  "breadcrumbHome": "首頁",
+  "nav": {
+    "faq": "常見問題",
+    "pro": "Pro",
+    "changelog": "新功能",
+    "support": "支援"
+  },
+  "footer": {
+    "home": "首頁",
+    "faq": "常見問題",
+    "pro": "Pro",
+    "support": "支援",
+    "changelog": "新功能",
+    "terms": "條款",
+    "refunds": "退款",
+    "privacy": "隱私權",
+    "language": "語言"
+  },
+  "home": {
+    "title": "Wakemint：在 Mac 選單列查看 Paddle 銷售與營收",
+    "description": "Wakemint 讓 Paddle 賣家即時看到每筆銷售，一眼掌握營收：在 Mac 選單列、小工具以及 iPhone 和 iPad 上。",
+    "iconAlt": "Wakemint App 圖像",
+    "h1": "你的生意，正在甦醒。",
+    "lead": "Wakemint 把今天的 Paddle 營收放進你的 Mac 選單列：銷售即時可見，節奏線與典型的一天比較，平靜地讀懂重要的數字。",
+    "cta": "下載 Mac 版",
+    "note": "版本 {version} · macOS {minMacOS} 或以上版本 · Apple 晶片與 Intel · 經 Apple 公證 · 自動更新",
+    "features": [
+      [
+        "今天，就在選單列",
+        "今天的營收顯示在時鐘旁邊，有銷售進來時硬幣會亮起。"
+      ],
+      [
+        "重要的數字",
+        "營收、MRR、訂閱者、退款與熱門產品，全部來自你自己的 Paddle 帳號。"
+      ],
+      [
+        "可以解決的問題",
+        "付款失敗時提醒你，並顯示有風險的金額，方便你追蹤。"
+      ],
+      [
+        "小工具隨處可見",
+        "在 Mac 桌面，以及 iPhone 和 iPad 的主畫面與鎖定畫面上。"
+      ],
+      [
+        "從設計上保護隱私",
+        "你的金鑰保存在鑰匙圈中，App 直接與 Paddle 溝通。沒有分析，沒有追蹤。"
+      ],
+      [
+        "Mac、iPhone 和 iPad",
+        "連接一次，你的帳號就會透過 iCloud 跟著你。"
+      ]
+    ],
+    "howH2": "如何使用",
+    "steps": [
+      "在 Paddle 後台建立一個唯讀 API 金鑰（Developer tools › Authentication）。",
+      "將它貼到 Wakemint。金鑰會保存在你的鑰匙圈中。",
+      "Wakemint 從 Paddle 讀取你的銷售，讓選單列、小工具與通知保持最新。"
+    ],
+    "proH3": "Wakemint Pro",
+    "proP": "免費版顯示一個 Paddle 帳號和最近 30 天。Pro 加入 iPhone、iPad 和 Mac 上的即時銷售提醒、所有小工具、包含完整歷史的本月與本年至今資料，以及集中一處的所有帳號。",
+    "proCta": "查看 Pro 方案",
+    "installH3": "比較喜歡 App Store？",
+    "installP": "Wakemint 也即將推出 Mac App Store 以及 iPhone 和 iPad 的 App Store 版本。Mac 版只需安裝一個：它們是同一個 App，會共用你的帳號。在網頁上購買了 Wakemint Pro？在下載的 Mac 版中，將授權金鑰貼到「設定」>「授權」；在 App Store 版本中，用你的電子郵件回復。",
+    "questionsH2": "常見問題",
+    "allQuestions": "所有問題"
+  },
+  "facts": {
+    "h2": "Wakemint 一覽",
+    "rows": [
+      [
+        "它是什麼",
+        "一款為 Paddle 賣家打造的銷售與營收 App"
+      ],
+      [
+        "支援裝置",
+        "Mac（macOS {minMacOS} 或以上版本）、iPhone 和 iPad（iOS {minIOS} 或以上版本）"
+      ],
+      [
+        "資料",
+        "使用唯讀 API 金鑰從你自己的 Paddle 帳號讀取，金鑰保存在鑰匙圈中"
+      ],
+      [
+        "伺服器",
+        "你的資料不經過伺服器：App 直接與 Paddle 溝通。選用的即時提醒會經過一個只保存裝置推播位址的中繼。"
+      ],
+      [
+        "目前版本",
+        "{version}"
+      ],
+      [
+        "開發者",
+        "{author}，西班牙的獨立開發者"
+      ]
+    ]
+  },
+  "band": {
+    "h2": "在選單列查看今天的銷售",
+    "p": "免費下載。一分鐘連接你的 Paddle 帳號。",
+    "cta": "下載 Mac 版",
+    "note": "macOS {minMacOS} 或以上版本 · Apple 晶片與 Intel · 經 Apple 公證"
+  },
+  "faq": {
+    "title": "Wakemint 常見問題：關於這款 Paddle 銷售 App",
+    "description": "關於 Wakemint 的解答：隱私權、Paddle API 金鑰、裝置、營收如何計算、Pro，以及 App Store 版或下載版。",
+    "crumb": "常見問題",
+    "h1": "常見問題",
+    "updated": "最後更新：{date}",
+    "items": [
+      [
+        "Wakemint 能做什麼？",
+        "Wakemint 讓你一眼掌握 Paddle 生意：今天的營收顯示在 Mac 選單列，有銷售進來時收到通知，營收、MRR、訂閱者、退款與熱門產品顯示在 App 和小工具中。"
+      ],
+      [
+        "Wakemint 會把我的資料傳到別處嗎？",
+        "不會。Wakemint 使用你自己的金鑰，從你的裝置直接與 Paddle API 溝通，App 不會傳送任何分析資料。如果你開啟即時提醒（Pro），你 Paddle 帳號中的 webhook 會把每個事件傳到 Wakemint 的中繼，中繼將其轉為通知，並且只保存你裝置的推播位址。詳情請見<a href=\"/privacy/\">隱私權政策</a>（英文）。"
+      ],
+      [
+        "需要哪種 Paddle API 金鑰？",
+        "一個具有讀取權限的 Paddle Billing API 金鑰。Wakemint 只讀取資料；除了開啟即時提醒時加入一個 webhook，它不會變更你 Paddle 帳號中的任何內容。你可以隨時在 Paddle 中刪除金鑰來撤銷存取。"
+      ],
+      [
+        "支援哪些裝置？",
+        "macOS 14 Sonoma 或以上版本的 Mac，以及 iOS 17 或以上版本的 iPhone 和 iPad。你的帳號會透過 iCloud 在裝置之間同步。"
+      ],
+      [
+        "免費版和 Pro 有什麼不同？",
+        "免費版顯示一個 Paddle 帳號、今天、最近 7 天和 30 天，以及 30 天的歷史。Pro 加入即時銷售提醒、所有小工具、包含完整歷史的本月與本年至今資料，以及你的所有帳號。Pro 可按月、按年（含一週免費）或一次付清永久使用，可在三部裝置上使用。<a href=\"{p}/pro/\">查看 Pro 方案</a>。"
+      ],
+      [
+        "支援 Paddle Classic 嗎？",
+        "不支援。Wakemint 適用於 Paddle 目前的平台 Paddle Billing。沙盒帳號也能使用，方便試用。"
+      ],
+      [
+        "營收是如何計算的？",
+        "營收是已完成銷售在扣除稅金與 Paddle 手續費後你實際獲得的金額，以 Paddle 撥款給你的幣別（或你選擇的幣別）顯示。日期依你裝置的時區計算。"
+      ],
+      [
+        "Mac App Store 版還是下載版？",
+        "都可以，但只安裝一個：它們是同一個 App，會共用你的帳號。從 wakemint.app 下載的版本會自動更新；App Store 版本由 App Store 更新。"
+      ]
+    ]
+  },
+  "support": {
+    "title": "Wakemint 支援",
+    "description": "Wakemint 說明：連接 Paddle、小工具、iCloud 同步、更新與購買。",
+    "h1": "支援",
+    "intro": "請寫信到 <a href=\"mailto:{email}\">{email}</a>，開發者通常會在一兩天內（以英文）回覆。請註明你的裝置、系統版本與 Wakemint 版本（「設定」>「關於」）。絕對不要傳送你的 Paddle API 金鑰。",
+    "sections": [
+      [
+        "連接 Paddle",
+        "Wakemint 需要一個具有讀取權限的 Paddle API 金鑰。在 Paddle 後台打開 Developer tools › Authentication，建立一個只有讀取權限的 API 金鑰，然後貼到 Wakemint。沙盒金鑰會顯示你的沙盒帳號，方便試用。"
+      ],
+      [
+        "數字與 Paddle 後台不同",
+        "Wakemint 的營收是已完成銷售在扣除稅金與 Paddle 手續費後你實際獲得的金額，以 Paddle 撥款給你的幣別（或你在設定中選擇的幣別）顯示。日期依你裝置的時區計算。Paddle 後台可能使用不同的定義、幣別或時區，所以某一天的合計可能不同。比較前請重新整理，或在銷售後等幾分鐘。"
+      ],
+      [
+        "小工具與選單列",
+        "小工具顯示 Wakemint 最後一次取得的資料。如果看起來過時，請打開一次 Wakemint 讓它重新整理，並確認 Wakemint 的背景 App 重新整理已開啟（iPhone 和 iPad：「設定」>「一般」）。"
+      ],
+      [
+        "其他裝置上的帳號",
+        "你的帳號與金鑰會透過 iCloud 同步到其他裝置。請在每部裝置上登入同一個 Apple 帳號並開啟 iCloud 鑰匙圈。新裝置可能需要幾分鐘才會同步。"
+      ],
+      [
+        "在 wakemint.app 購買的 Wakemint Pro",
+        "付款後，授權金鑰會以電子郵件寄給你。在本網站的 Mac 版中，將它貼到「設定」>「授權」。在 iPhone、iPad 和 Mac App Store 版中，打開 Wakemint，點一下「升級到 Pro」，再選擇<em>在 wakemint.app 購買的？在這裡回復</em>，並使用同一個電子郵件。Pro 可在三部裝置上使用；「設定」>「授權」（或「你的方案」>「裝置」）會顯示這些裝置並可空出名額。"
+      ],
+      [
+        "Mac：App Store 還是 wakemint.app",
+        "Mac 版可在 Mac App Store 取得，也可從 wakemint.app 下載。只安裝一個：它們是同一個 App，會共用你的帳號。下載版會自動更新（Wakemint > 檢查更新項目）。"
+      ],
+      [
+        "購買與退款",
+        "App Store 購買由 Apple 在 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> 辦理退款。在 wakemint.app 的購買，請參閱<a href=\"/refunds/\">退款政策</a>（英文），或在 <a href=\"https://paddle.net\">paddle.net</a> 查詢你的訂單。"
+      ]
+    ]
+  },
+  "pro": {
+    "title": "Wakemint Pro：方案與價格",
+    "description": "即時銷售提醒、所有 Paddle 帳號與完整歷史。按月、按年（含一週免費）或一次付清。",
+    "h1": "Wakemint Pro",
+    "lead": "iPhone 和 Mac 上的即時銷售提醒、所有 Paddle 帳號、完整歷史，以及本月與本年至今資料。",
+    "monthly": "月付",
+    "monthlyPer": "每月",
+    "yearly": "年付",
+    "yearlyPer": "每年，首週免費",
+    "lifetime": "終身",
+    "lifetimePer": "一次付清",
+    "after": "付款後，你會收到一封附有授權金鑰的電子郵件。在 iPhone、iPad 和 Mac App Store 版中，打開 Wakemint，點一下「升級到 Pro」，再選擇<em>在 wakemint.app 購買的？在這裡回復</em>。在本網站的 Mac 版中，將金鑰貼到「設定」>「授權」。Pro 可在三部裝置上使用。",
+    "paddle": "Paddle 是我們的經銷商，負責付款、稅金與收據。14 天內可退款：請參閱<a href=\"/refunds/\">退款政策</a>（英文）。訂閱會自動續訂，直到你透過收據郵件取消。",
+    "testMode": "<strong>測試模式：</strong>此結帳使用 Paddle 沙盒。請使用卡號 4242 4242 4242 4242、任何未來日期與任何 CVC。"
+  },
+  "thanks": {
+    "title": "感謝購買 Wakemint Pro",
+    "description": "你的 Wakemint Pro 授權正以電子郵件寄送。",
+    "h1": "謝謝！",
+    "p": "你的授權金鑰正寄往你的信箱，通常一分鐘內就會送達。",
+    "apps": "<strong>iPhone、iPad、Mac App Store 版：</strong>打開 Wakemint，點一下「升級到 Pro」，再選擇<em>在 wakemint.app 購買的？在這裡回復</em>，並輸入同一個電子郵件。",
+    "direct": "<strong>本網站的 Mac 版：</strong>將金鑰貼到「設定」>「授權」。",
+    "help": "幾分鐘後仍沒收到郵件？請查看垃圾郵件，或寫信到 <a href=\"mailto:{email}\">{email}</a>。"
+  },
+  "restore": {
+    "title": "開啟 Wakemint Pro",
+    "description": "打開 Wakemint，在這部裝置上開啟 Pro。",
+    "h1": "開啟 Wakemint Pro",
+    "p": "如果 Wakemint 沒有自動打開，請在你要求連結的裝置上從這裡打開。",
+    "open": "打開 Wakemint",
+    "small": "連結只能使用一次，15 分鐘內有效。如已過期，請在 Wakemint 中要求新連結：「升級到 Pro」> <em>在 wakemint.app 購買的？在這裡回復</em>。"
+  }
+}

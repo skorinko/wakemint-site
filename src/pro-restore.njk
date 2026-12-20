@@ -1,14 +1,20 @@
----
-permalink: /pro/restore/
-title: "Turn on Wakemint Pro"
-description: "Opens Wakemint to turn on Pro on this device."
-noindex: true
+---js
+{
+  pagination: { data: "site.locales", size: 1, alias: "locale", addAllPagesToCollections: true },
+  pageKey: "pro-restore",
+  noindex: true,
+  eleventyComputed: {
+    permalink: (d) => `${d.locale.prefix}/pro/restore/`,
+    title: (d) => (d.i18n[d.locale.code] || d.i18n.en).restore.title,
+    description: (d) => (d.i18n[d.locale.code] || d.i18n.en).restore.description,
+  },
+}
 ---
 <article class="doc">
-  <h1>Turn on Wakemint Pro</h1>
-  <p>If Wakemint didn't open by itself, open it from here on the device where you asked for the link.</p>
-  <p><a id="open" class="button" href="wakemint://pro/restore">Open Wakemint</a></p>
-  <p class="small">The link works once, for 15 minutes. If it has expired, ask for a new one in Wakemint: Upgrade, <em>Bought on wakemint.app? Restore it here</em>.</p>
+  <h1>{{ t.restore.h1 }}</h1>
+  <p>{{ t.restore.p }}</p>
+  <p><a id="open" class="button" href="wakemint://pro/restore">{{ t.restore.open }}</a></p>
+  <p class="small">{{ t.restore.small | safe }}</p>
 </article>
 <script>
   const token = new URLSearchParams(location.search).get("token");

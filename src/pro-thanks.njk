@@ -1,15 +1,21 @@
----
-permalink: /pro/thanks/
-title: "Thank you for buying Wakemint Pro"
-description: "Your Wakemint Pro license is on its way by email."
-noindex: true
+---js
+{
+  pagination: { data: "site.locales", size: 1, alias: "locale", addAllPagesToCollections: true },
+  pageKey: "pro-thanks",
+  noindex: true,
+  eleventyComputed: {
+    permalink: (d) => `${d.locale.prefix}/pro/thanks/`,
+    title: (d) => (d.i18n[d.locale.code] || d.i18n.en).thanks.title,
+    description: (d) => (d.i18n[d.locale.code] || d.i18n.en).thanks.description,
+  },
+}
 ---
 <article class="doc">
-  <h1>Thank you!</h1>
-  <p>Your license key is on its way to your email. It usually arrives within a minute.</p>
+  <h1>{{ t.thanks.h1 }}</h1>
+  <p>{{ t.thanks.p }}</p>
   <ul>
-    <li><strong>iPhone, iPad, Mac App Store version:</strong> open Wakemint, tap Upgrade, then <em>Bought on wakemint.app? Restore it here</em>, and enter the same email.</li>
-    <li><strong>Mac version from this site:</strong> paste the key in Settings, License.</li>
+    <li>{{ t.thanks.apps | safe }}</li>
+    <li>{{ t.thanks.direct | safe }}</li>
   </ul>
-  <p>No email after a few minutes? Check spam, or write to <a href="mailto:macapps.support@icloud.com">macapps.support@icloud.com</a>.</p>
+  <p>{{ t.thanks.help | fmt(v) | safe }}</p>
 </article>

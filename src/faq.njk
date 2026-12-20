@@ -1,20 +1,24 @@
 ---js
 {
-  permalink: "/faq/",
+  pagination: { data: "site.locales", size: 1, alias: "locale", addAllPagesToCollections: true },
+  pageKey: "faq",
   schema: ["app", "faq"],
   placement: "faq",
-  updated: "2026-12-19",
-  title: "Wakemint FAQ: questions about the Paddle sales app",
-  description: "Answers about Wakemint: privacy, Paddle API keys, devices, how revenue is counted, and App Store or download.",
-  crumbs: [{ name: "FAQ" }],
-  eleventyComputed: { faqItems: (d) => d.faq },
+  updated: "2026-12-20",
+  eleventyComputed: {
+    permalink: (d) => `${d.locale.prefix}/faq/`,
+    title: (d) => (d.i18n[d.locale.code] || d.i18n.en).faq.title,
+    description: (d) => (d.i18n[d.locale.code] || d.i18n.en).faq.description,
+    crumbs: (d) => [{ name: (d.i18n[d.locale.code] || d.i18n.en).faq.crumb }],
+    faqItems: (d) => (d.i18n[d.locale.code] || d.i18n.en).faq.items,
+  },
 }
 ---
 <article class="doc">
-  <h1>Frequently asked questions</h1>
-  <p class="answer">{{ site.oneLiner }}</p>
+  <h1>{{ t.faq.h1 }}</h1>
+  <p class="answer">{{ t.home.description }}</p>
   {% include "faq.njk" %}
-  <p class="updated">Last updated: {{ updated | localDate }}</p>
+  <p class="updated">{{ t.faq.updated | fmt({ date: (updated | localDate(locale.hreflang)) }) }}</p>
 </article>
 
 {% include "facts.njk" %}

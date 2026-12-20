@@ -59,8 +59,19 @@ export default function (cfg) {
   cfg.addPassthroughCopy("CNAME");
   cfg.addPassthroughCopy({ static: "/" });
 
-  cfg.addFilter("localDate", (date) =>
-    new Intl.DateTimeFormat("en", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }).format(new Date(date)));
+  cfg.addFilter("localDate", (date, hreflang = "en") =>
+    new Intl.DateTimeFormat(hreflang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }).format(new Date(date)));
+  // "{version}" style placeholders in translated strings, filled from the page's `v`.
+  cfg.addFilter("fmt", (text, vars = {}) => String(text).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m)));
+  // Every page sharing a pageKey is a translation of the same page: for hreflang and the switcher.
+  cfg.addFilter("translations", function (pages, key) {
+    if (!key) return [];
+    const order = site.locales.map((l) => l.code);
+    return pages
+      .filter((p) => p.data.pageKey === key && p.data.locale)
+      .map((p) => ({ url: p.url, hreflang: p.data.locale.hreflang, code: p.data.locale.code, name: p.data.locale.name }))
+      .sort((a, b) => order.indexOf(a.code) - order.indexOf(b.code));
+  });
   cfg.addFilter("isoDate", (date) => new Date(date).toISOString().slice(0, 10));
   cfg.addFilter("rfc822", (date) => new Date(date).toUTCString());
   cfg.addFilter("absolute", (url) => (url.startsWith("http") ? url : site.url + url));

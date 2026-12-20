@@ -1,0 +1,213 @@
+{
+  "skip": "本文へ移動",
+  "breadcrumbHome": "ホーム",
+  "nav": {
+    "faq": "よくある質問",
+    "pro": "Pro",
+    "changelog": "新機能",
+    "support": "サポート"
+  },
+  "footer": {
+    "home": "ホーム",
+    "faq": "よくある質問",
+    "pro": "Pro",
+    "support": "サポート",
+    "changelog": "新機能",
+    "terms": "利用規約",
+    "refunds": "返金",
+    "privacy": "プライバシー",
+    "language": "言語"
+  },
+  "home": {
+    "title": "Wakemint：Paddleの売上と収益をMacのメニューバーに",
+    "description": "WakemintはPaddleの販売者に、売上を発生した瞬間に、収益をひと目で、Macのメニューバーやウィジェット、iPhoneとiPadで見せます。",
+    "iconAlt": "Wakemintのアプリアイコン",
+    "h1": "ビジネスの目覚め。",
+    "lead": "Wakemintは今日のPaddleの売上をMacのメニューバーに表示します。売上は発生した瞬間に、いつもの日と比べたペースラインと、大事な数字を穏やかに読み取れる表示とともに。",
+    "cta": "Mac版をダウンロード",
+    "note": "バージョン{version} · macOS {minMacOS}以降 · Appleシリコン・Intel対応 · Appleによる公証済み · 自動アップデート",
+    "features": [
+      [
+        "今日の数字をメニューバーに",
+        "今日の売上が時計の隣に。売上が入るとコインが光ります。"
+      ],
+      [
+        "大事な数字",
+        "売上、MRR、購読者、返金、人気の製品。すべてあなたのPaddleアカウントから。"
+      ],
+      [
+        "対処できる問題",
+        "支払いが失敗したら、未回収のおそれがある金額とともにお知らせ。すぐに対応できます。"
+      ],
+      [
+        "どこでもウィジェット",
+        "Macのデスクトップ、iPhoneとiPadのホーム画面とロック画面に。"
+      ],
+      [
+        "設計からプライベート",
+        "キーはキーチェーンに保存され、アプリはPaddleと直接通信します。分析もトラッキングもありません。"
+      ],
+      [
+        "Mac、iPhone、iPad",
+        "一度接続すれば、アカウントはiCloudでほかのデバイスにも。"
+      ]
+    ],
+    "howH2": "使い方",
+    "steps": [
+      "Paddleのダッシュボードで読み取り専用のAPIキーを作成します（Developer tools › Authentication）。",
+      "Wakemintに貼り付けます。キーはキーチェーンに保存されます。",
+      "WakemintがPaddleから売上を読み取り、メニューバー、ウィジェット、通知を最新に保ちます。"
+    ],
+    "proH3": "Wakemint Pro",
+    "proP": "無料版では1つのPaddleアカウントと直近30日間を表示します。Proでは、iPhone、iPad、Macでのリアルタイムの売上通知、すべてのウィジェット、すべての履歴を含む今月・今年の累計、すべてのアカウントをひとつの場所にまとめられます。",
+    "proCta": "Proのプランを見る",
+    "installH3": "App Storeのほうがいいですか？",
+    "installP": "WakemintはMac App Store、iPhone・iPad向けApp Storeにも登場予定です。Mac版はどちらか一方だけをインストールしてください。同じアプリで、アカウントも共有されます。WebでWakemint Proを購入した場合、ダウンロード版のMacでは設定の「ライセンス」にライセンスキーを貼り付け、App Store版ではメールアドレスで復元します。",
+    "questionsH2": "よくある質問",
+    "allQuestions": "すべての質問"
+  },
+  "facts": {
+    "h2": "Wakemintの概要",
+    "rows": [
+      [
+        "どんなアプリ",
+        "Paddleの販売者のための売上・収益アプリ"
+      ],
+      [
+        "対応デバイス",
+        "Mac（macOS {minMacOS}以降）、iPhoneとiPad（iOS {minIOS}以降）"
+      ],
+      [
+        "データ",
+        "読み取り専用のAPIキーであなたのPaddleアカウントから読み取り、キーはキーチェーンに保存"
+      ],
+      [
+        "サーバ",
+        "データ用のサーバはありません。アプリはPaddleと直接通信します。任意のリアルタイム通知は、デバイスのプッシュアドレスだけを保存するリレーを経由します。"
+      ],
+      [
+        "最新バージョン",
+        "{version}"
+      ],
+      [
+        "開発者",
+        "スペインの独立系開発者、{author}"
+      ]
+    ]
+  },
+  "band": {
+    "h2": "今日の売上をメニューバーで",
+    "p": "無料でダウンロード。Paddleアカウントは1分で接続できます。",
+    "cta": "Mac版をダウンロード",
+    "note": "macOS {minMacOS}以降 · Appleシリコン・Intel対応 · Appleによる公証済み"
+  },
+  "faq": {
+    "title": "Wakemintのよくある質問：Paddle売上アプリについて",
+    "description": "Wakemintについての回答：プライバシー、PaddleのAPIキー、対応デバイス、売上の数え方、Pro、App Store版とダウンロード版。",
+    "crumb": "よくある質問",
+    "h1": "よくある質問",
+    "updated": "最終更新日：{date}",
+    "items": [
+      [
+        "Wakemintで何ができますか？",
+        "WakemintはPaddleのビジネスをひと目で見せます。今日の売上をMacのメニューバーに、売上が入ったら通知を、そして売上、MRR、購読者、返金、人気の製品をアプリとウィジェットに。"
+      ],
+      [
+        "Wakemintはデータをどこかに送りますか？",
+        "いいえ。WakemintはあなたのキーでデバイスからPaddleのAPIと直接通信し、アプリは分析データを送りません。リアルタイム通知（Pro）をオンにすると、PaddleアカウントのwebhookがイベントごとにWakemintのリレーへ送り、リレーが通知に変えます。リレーが保存するのはデバイスのプッシュアドレスだけです。詳しくは<a href=\"/privacy/\">プライバシーポリシー</a>（英語）をご覧ください。"
+      ],
+      [
+        "どんなPaddle APIキーが必要ですか？",
+        "読み取り権限のあるPaddle BillingのAPIキーです。Wakemintは読み取りのみで、リアルタイム通知をオンにしたときにwebhookを1つ追加する以外、Paddleアカウントを変更しません。Paddleでキーを削除すれば、いつでもアクセスを取り消せます。"
+      ],
+      [
+        "どのデバイスで使えますか？",
+        "macOS 14 Sonoma以降のMac、iOS 17以降のiPhoneとiPadです。アカウントはiCloudでデバイス間に同期されます。"
+      ],
+      [
+        "無料版とProの違いは？",
+        "無料版は1つのPaddleアカウント、今日、直近7日と30日、30日分の履歴を表示します。Proでは、リアルタイムの売上通知、すべてのウィジェット、すべての履歴を含む今月・今年の累計、すべてのアカウントが使えます。Proは月額、1週間無料の年額、または買い切りから選べ、3台のデバイスで使えます。<a href=\"{p}/pro/\">Proのプランを見る</a>。"
+      ],
+      [
+        "Paddle Classicでも使えますか？",
+        "いいえ。WakemintはPaddleの現行プラットフォームであるPaddle Billingで動作します。サンドボックスアカウントも使えるので、試すのに便利です。"
+      ],
+      [
+        "売上はどう数えますか？",
+        "売上は、完了した販売から税とPaddle手数料を差し引いた手取りで、Paddleからの支払い通貨（または選んだ通貨）で表示します。日付はデバイスのタイムゾーンに従います。"
+      ],
+      [
+        "Mac App Store版とダウンロード版、どちらがいいですか？",
+        "どちらでもかまいませんが、インストールは一方だけにしてください。同じアプリで、アカウントも共有されます。wakemint.appのダウンロード版は自動でアップデートされ、App Store版はApp Storeからアップデートされます。"
+      ]
+    ]
+  },
+  "support": {
+    "title": "Wakemintサポート",
+    "description": "Wakemintのヘルプ：Paddleの接続、ウィジェット、iCloud同期、アップデート、購入。",
+    "h1": "サポート",
+    "intro": "<a href=\"mailto:{email}\">{email}</a>までご連絡ください。通常1〜2日以内に開発者が（英語で）お返事します。デバイス、システムのバージョン、Wakemintのバージョン（設定 › 情報）をお知らせください。PaddleのAPIキーは絶対に送らないでください。",
+    "sections": [
+      [
+        "Paddleの接続",
+        "Wakemintには読み取り権限のあるPaddleのAPIキーが必要です。PaddleのダッシュボードでDeveloper tools › Authenticationを開き、読み取り権限だけのAPIキーを作成してWakemintに貼り付けてください。サンドボックスのキーならサンドボックスアカウントが表示され、試すのに便利です。"
+      ],
+      [
+        "数字がPaddleのダッシュボードと違う",
+        "Wakemintの売上は、完了した販売から税とPaddle手数料を差し引いた手取りで、Paddleからの支払い通貨（または設定で選んだ通貨）で表示します。日付はデバイスのタイムゾーンに従います。Paddleのダッシュボードは定義、通貨、タイムゾーンが異なる場合があるため、1日の合計が違うことがあります。比べる前に更新するか、販売後に数分お待ちください。"
+      ],
+      [
+        "ウィジェットとメニューバー",
+        "ウィジェットはWakemintが最後に取得したデータを表示します。古く見えるときは、一度Wakemintを開いて更新させ、Wakemintのバックグラウンド更新がオンになっているか確認してください（iPhoneとiPad：設定 › 一般）。"
+      ],
+      [
+        "ほかのデバイスのアカウント",
+        "アカウントとキーはiCloudでほかのデバイスに届きます。各デバイスで同じApple Accountにサインインし、iCloudキーチェーンをオンにしてください。新しいデバイスでは反映まで数分かかることがあります。"
+      ],
+      [
+        "wakemint.appで購入したWakemint Pro",
+        "支払い後、ライセンスキーがメールで届きます。このサイトのMac版では、設定の「ライセンス」に貼り付けてください。iPhone、iPad、Mac App Store版では、Wakemintを開いて「Proにアップグレード」をタップし、<em>wakemint.appで購入しましたか？ここで復元</em>から同じメールアドレスを使ってください。Proは3台のデバイスで使えます。設定の「ライセンス」（または「あなたのプラン」›「デバイス」）でデバイスの確認や空き枠の確保ができます。"
+      ],
+      [
+        "Mac：App Storeかwakemint.appか",
+        "Mac版はMac App Storeと、wakemint.appからのダウンロードで入手できます。インストールは一方だけにしてください。同じアプリで、アカウントも共有されます。ダウンロード版は自動でアップデートされます（Wakemint › アップデートを確認）。"
+      ],
+      [
+        "購入と返金",
+        "App Storeでの購入は、Appleが<a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>で返金します。wakemint.appでの購入は<a href=\"/refunds/\">返金ポリシー</a>（英語）をご覧いただくか、<a href=\"https://paddle.net\">paddle.net</a>で注文を確認してください。"
+      ]
+    ]
+  },
+  "pro": {
+    "title": "Wakemint Pro：プランと価格",
+    "description": "リアルタイムの売上通知、すべてのPaddleアカウント、すべての履歴。月額、1週間無料の年額、または買い切り。",
+    "h1": "Wakemint Pro",
+    "lead": "iPhoneとMacでのリアルタイムの売上通知、すべてのPaddleアカウント、すべての履歴、今月・今年の累計。",
+    "monthly": "月額",
+    "monthlyPer": "／月",
+    "yearly": "年額",
+    "yearlyPer": "／年、最初の1週間無料",
+    "lifetime": "買い切り",
+    "lifetimePer": "1回のみ",
+    "after": "支払い後、ライセンスキーがメールで届きます。iPhone、iPad、Mac App Store版では、Wakemintを開いて「Proにアップグレード」をタップし、<em>wakemint.appで購入しましたか？ここで復元</em>を選んでください。このサイトのMac版では、設定の「ライセンス」にキーを貼り付けます。Proは3台のデバイスで使えます。",
+    "paddle": "Paddleは当社の販売代理店で、支払い、税、領収書を扱います。14日以内の返金については<a href=\"/refunds/\">返金ポリシー</a>（英語）をご覧ください。サブスクリプションは領収書メールから解約するまで更新されます。",
+    "testMode": "<strong>テストモード：</strong>このチェックアウトはPaddleのサンドボックスを使います。カード番号4242 4242 4242 4242、任意の将来の日付、任意のCVCを使ってください。"
+  },
+  "thanks": {
+    "title": "Wakemint Proのご購入ありがとうございます",
+    "description": "Wakemint Proのライセンスをメールでお送りしています。",
+    "h1": "ありがとうございます！",
+    "p": "ライセンスキーをメールでお送りしています。通常1分以内に届きます。",
+    "apps": "<strong>iPhone、iPad、Mac App Store版：</strong>Wakemintを開いて「Proにアップグレード」をタップし、<em>wakemint.appで購入しましたか？ここで復元</em>で同じメールアドレスを入力してください。",
+    "direct": "<strong>このサイトのMac版：</strong>設定の「ライセンス」にキーを貼り付けてください。",
+    "help": "数分たってもメールが届かない場合は、迷惑メールフォルダを確認するか、<a href=\"mailto:{email}\">{email}</a>までご連絡ください。"
+  },
+  "restore": {
+    "title": "Wakemint Proを有効にする",
+    "description": "Wakemintを開いて、このデバイスでProを有効にします。",
+    "h1": "Wakemint Proを有効にする",
+    "p": "Wakemintが自動で開かなかった場合は、リンクをリクエストしたデバイスでここから開いてください。",
+    "open": "Wakemintを開く",
+    "small": "リンクは1回、15分間だけ有効です。期限切れの場合は、Wakemintで新しいリンクをリクエストしてください：「Proにアップグレード」› <em>wakemint.appで購入しましたか？ここで復元</em>。"
+  }
+}

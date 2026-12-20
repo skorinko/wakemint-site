@@ -1,0 +1,213 @@
+{
+  "skip": "Aller au contenu",
+  "breadcrumbHome": "Accueil",
+  "nav": {
+    "faq": "FAQ",
+    "pro": "Pro",
+    "changelog": "Nouveautés",
+    "support": "Assistance"
+  },
+  "footer": {
+    "home": "Accueil",
+    "faq": "FAQ",
+    "pro": "Pro",
+    "support": "Assistance",
+    "changelog": "Nouveautés",
+    "terms": "Conditions",
+    "refunds": "Remboursements",
+    "privacy": "Confidentialité",
+    "language": "Langue"
+  },
+  "home": {
+    "title": "Wakemint : ventes et chiffre d’affaires Paddle dans la barre des menus du Mac",
+    "description": "Wakemint montre aux vendeurs Paddle leurs ventes en direct et leur chiffre d’affaires d’un coup d’œil, dans la barre des menus du Mac, dans des widgets et sur iPhone et iPad.",
+    "iconAlt": "Icône de l’app Wakemint",
+    "h1": "Votre activité se réveille.",
+    "lead": "Wakemint affiche le chiffre d’affaires Paddle du jour dans la barre des menus de votre Mac, avec les ventes en direct, une courbe de rythme comparée à un jour type et une lecture sereine des chiffres qui comptent.",
+    "cta": "Télécharger pour Mac",
+    "note": "Version {version} · macOS {minMacOS} ou ultérieur · Apple silicon et Intel · notarisée par Apple · se met à jour toute seule",
+    "features": [
+      [
+        "Aujourd’hui, dans la barre des menus",
+        "Le chiffre d’affaires du jour s’affiche à côté de l’horloge, et la pièce s’allume à chaque vente."
+      ],
+      [
+        "Les chiffres qui comptent",
+        "Chiffre d’affaires, MRR, abonnés, remboursements et meilleurs produits, tirés de votre propre compte Paddle."
+      ],
+      [
+        "Des problèmes que vous pouvez régler",
+        "Une alerte quand des paiements échouent, avec le montant en jeu, pour relancer à temps."
+      ],
+      [
+        "Des widgets partout",
+        "Sur le bureau du Mac, l’écran d’accueil et l’écran verrouillé de l’iPhone et de l’iPad."
+      ],
+      [
+        "Privé par conception",
+        "Votre clé reste dans votre trousseau et l’app parle directement à Paddle. Ni analyse, ni suivi."
+      ],
+      [
+        "Mac, iPhone et iPad",
+        "Connectez-vous une fois et vos comptes vous suivent via iCloud."
+      ]
+    ],
+    "howH2": "Comment ça marche",
+    "steps": [
+      "Créez une clé API en lecture seule dans votre tableau de bord Paddle (Developer tools, Authentication).",
+      "Collez-la dans Wakemint. Elle reste dans votre trousseau.",
+      "Wakemint lit vos ventes chez Paddle et tient à jour la barre des menus, les widgets et les notifications."
+    ],
+    "proH3": "Wakemint Pro",
+    "proP": "La version gratuite affiche un compte Paddle et les 30 derniers jours. Pro ajoute les alertes de vente en temps réel sur iPhone, iPad et Mac, tous les widgets, le mois et l’année en cours avec tout votre historique, et tous vos comptes au même endroit.",
+    "proCta": "Voir les formules Pro",
+    "installH3": "Vous préférez l’App Store ?",
+    "installP": "Wakemint arrive aussi sur le Mac App Store et l’App Store pour iPhone et iPad. N’installez qu’une version Mac : c’est la même app et elles partagent vos comptes. Vous avez acheté Wakemint Pro sur le web ? Dans la version Mac téléchargée, collez la clé de licence dans Réglages, Licence ; dans les versions App Store, restaurez-la avec votre e-mail.",
+    "questionsH2": "Questions",
+    "allQuestions": "Toutes les questions"
+  },
+  "facts": {
+    "h2": "Wakemint en bref",
+    "rows": [
+      [
+        "Ce que c’est",
+        "Une app de ventes et de chiffre d’affaires pour les vendeurs Paddle"
+      ],
+      [
+        "Fonctionne sur",
+        "Mac (macOS {minMacOS} ou ultérieur), iPhone et iPad (iOS {minIOS} ou ultérieur)"
+      ],
+      [
+        "Données",
+        "Lues depuis votre propre compte Paddle avec une clé API en lecture seule, gardée dans votre trousseau"
+      ],
+      [
+        "Serveurs",
+        "Aucun pour vos données : l’app parle directement à Paddle. Les alertes en temps réel, facultatives, passent par un relais qui ne garde que les adresses push de vos appareils."
+      ],
+      [
+        "Version actuelle",
+        "{version}"
+      ],
+      [
+        "Créée par",
+        "{author}, développeur indépendant en Espagne"
+      ]
+    ]
+  },
+  "band": {
+    "h2": "Voyez les ventes du jour dans votre barre des menus",
+    "p": "Téléchargement gratuit. Connectez votre compte Paddle en une minute.",
+    "cta": "Télécharger pour Mac",
+    "note": "macOS {minMacOS} ou ultérieur · Apple silicon et Intel · notarisée par Apple"
+  },
+  "faq": {
+    "title": "FAQ Wakemint : questions sur l’app de ventes Paddle",
+    "description": "Réponses sur Wakemint : confidentialité, clés API Paddle, appareils, calcul du chiffre d’affaires, Pro, et App Store ou téléchargement.",
+    "crumb": "FAQ",
+    "h1": "Questions fréquentes",
+    "updated": "Dernière mise à jour : {date}",
+    "items": [
+      [
+        "Que fait Wakemint ?",
+        "Wakemint montre votre activité Paddle d’un coup d’œil : le chiffre d’affaires du jour dans la barre des menus du Mac, une notification à chaque vente, et le chiffre d’affaires, le MRR, les abonnés, les remboursements et les meilleurs produits dans l’app et les widgets."
+      ],
+      [
+        "Wakemint envoie-t-elle mes données quelque part ?",
+        "Non. Wakemint parle directement à l’API de Paddle depuis votre appareil avec votre propre clé, et l’app n’envoie aucune donnée d’analyse. Si vous activez les alertes en temps réel (Pro), un webhook de votre compte Paddle envoie chaque événement au relais de Wakemint, qui en fait une notification et ne garde que les adresses push de vos appareils. La <a href=\"/privacy/\">politique de confidentialité</a> (en anglais) donne les détails."
+      ],
+      [
+        "Quel type de clé API Paddle faut-il ?",
+        "Une clé API Paddle Billing avec des autorisations de lecture. Wakemint ne fait que lire ; elle ne modifie rien dans votre compte Paddle, sauf l’ajout d’un webhook si vous activez les alertes en temps réel. Vous pouvez supprimer la clé dans Paddle à tout moment pour révoquer l’accès."
+      ],
+      [
+        "Sur quels appareils fonctionne-t-elle ?",
+        "Sur Mac avec macOS 14 Sonoma ou ultérieur, et sur iPhone et iPad avec iOS 17 ou ultérieur. Vos comptes vous suivent d’un appareil à l’autre via iCloud."
+      ],
+      [
+        "Qu’est-ce qui est gratuit, qu’est-ce qui est Pro ?",
+        "La version gratuite affiche un compte Paddle, aujourd’hui, les 7 et 30 derniers jours, et 30 jours d’historique. Pro ajoute les alertes de vente en temps réel, tous les widgets, le mois et l’année en cours avec tout votre historique, et tous vos comptes. Pro existe en mensuel, en annuel avec une semaine offerte, ou en paiement unique pour toujours, et fonctionne sur trois appareils. <a href=\"{p}/pro/\">Voir les formules Pro</a>."
+      ],
+      [
+        "Fonctionne-t-elle avec Paddle Classic ?",
+        "Non. Wakemint fonctionne avec Paddle Billing, la plateforme actuelle de Paddle. Les comptes bac à sable fonctionnent aussi, pratique pour essayer."
+      ],
+      [
+        "Comment le chiffre d’affaires est-il calculé ?",
+        "Le chiffre d’affaires est ce que vous gagnez après taxes et frais Paddle, sur les ventes terminées, dans la devise dans laquelle Paddle vous paie (ou celle que vous choisissez). Les jours suivent le fuseau horaire de votre appareil."
+      ],
+      [
+        "Version Mac App Store ou téléchargement ?",
+        "Les deux conviennent, mais n’en installez qu’une : c’est la même app et elles partagent vos comptes. La version téléchargée sur wakemint.app se met à jour toute seule ; la version App Store est mise à jour par l’App Store."
+      ]
+    ]
+  },
+  "support": {
+    "title": "Assistance Wakemint",
+    "description": "Aide pour Wakemint : connexion à Paddle, widgets, synchronisation iCloud, mises à jour et achats.",
+    "h1": "Assistance",
+    "intro": "Écrivez à <a href=\"mailto:{email}\">{email}</a> et le développeur vous répondra, en général sous un ou deux jours (en anglais). Indiquez votre appareil, sa version du système et la version de Wakemint (Réglages, À propos). N’envoyez jamais votre clé API Paddle.",
+    "sections": [
+      [
+        "Connecter Paddle",
+        "Wakemint a besoin d’une clé API Paddle avec accès en lecture. Dans votre tableau de bord Paddle, ouvrez Developer tools, Authentication, créez une clé API avec des autorisations de lecture seulement, et collez-la dans Wakemint. Une clé de bac à sable affiche votre compte de bac à sable, pratique pour essayer."
+      ],
+      [
+        "Les chiffres diffèrent du tableau de bord Paddle",
+        "Le chiffre d’affaires de Wakemint est ce que vous gagnez après taxes et frais Paddle, sur les ventes terminées, dans la devise dans laquelle Paddle vous paie (ou celle choisie dans les Réglages). Les jours suivent le fuseau horaire de votre appareil. Le tableau de bord Paddle peut utiliser une autre définition, devise ou fuseau horaire, donc le total d’une journée peut différer. Actualisez, ou attendez quelques minutes après une vente, avant de comparer."
+      ],
+      [
+        "Widgets et barre des menus",
+        "Les widgets affichent les dernières données récupérées par Wakemint. Si l’un d’eux semble dépassé, ouvrez Wakemint une fois pour qu’elle s’actualise, et vérifiez que l’actualisation en arrière-plan est activée pour Wakemint (iPhone et iPad : Réglages, Général)."
+      ],
+      [
+        "Comptes sur vos autres appareils",
+        "Vos comptes et clés arrivent sur vos autres appareils via iCloud. Connectez-vous au même compte Apple sur chaque appareil et activez le trousseau iCloud. Un nouvel appareil peut mettre quelques minutes à se mettre à jour."
+      ],
+      [
+        "Wakemint Pro acheté sur wakemint.app",
+        "Votre clé de licence arrive par e-mail après le paiement. Dans la version Mac de ce site, collez-la dans Réglages, Licence. Sur iPhone, iPad et la version Mac App Store, ouvrez Wakemint, touchez Passer à Pro, puis <em>Acheté sur wakemint.app ? Restaurez-le ici</em>, et utilisez le même e-mail. Pro fonctionne sur trois appareils ; Réglages, Licence (ou Votre formule, Appareils) les affiche et libère une place."
+      ],
+      [
+        "Mac : App Store ou wakemint.app",
+        "La version Mac est disponible sur le Mac App Store et en téléchargement sur wakemint.app. N’en installez qu’une : c’est la même app et elles partagent vos comptes. La version téléchargée se met à jour toute seule (Wakemint, Rechercher des mises à jour)."
+      ],
+      [
+        "Achats et remboursements",
+        "Les achats App Store sont remboursés par Apple sur <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Pour les achats sur wakemint.app, consultez la <a href=\"/refunds/\">politique de remboursement</a> (en anglais), ou retrouvez votre commande sur <a href=\"https://paddle.net\">paddle.net</a>."
+      ]
+    ]
+  },
+  "pro": {
+    "title": "Wakemint Pro : formules et prix",
+    "description": "Alertes de vente en temps réel, tous vos comptes Paddle et tout votre historique. Mensuel, annuel avec une semaine offerte, ou paiement unique.",
+    "h1": "Wakemint Pro",
+    "lead": "Alertes de vente en temps réel sur iPhone et Mac, tous vos comptes Paddle, tout votre historique, et le mois et l’année en cours.",
+    "monthly": "Mensuel",
+    "monthlyPer": "par mois",
+    "yearly": "Annuel",
+    "yearlyPer": "par an, première semaine offerte",
+    "lifetime": "À vie",
+    "lifetimePer": "une fois",
+    "after": "Après le paiement, vous recevez un e-mail avec votre clé de licence. Sur iPhone, iPad et la version Mac App Store, ouvrez Wakemint, touchez Passer à Pro, puis <em>Acheté sur wakemint.app ? Restaurez-le ici</em>. Dans la version Mac de ce site, collez la clé dans Réglages, Licence. Pro fonctionne sur trois appareils.",
+    "paddle": "Paddle est notre revendeur et gère le paiement, les taxes et les reçus. Remboursement sous 14 jours : voir la <a href=\"/refunds/\">politique de remboursement</a> (en anglais). Les abonnements se renouvellent jusqu’à leur résiliation depuis votre e-mail de reçu.",
+    "testMode": "<strong>Mode test :</strong> ce paiement utilise le bac à sable de Paddle. Utilisez la carte 4242 4242 4242 4242, une date future et n’importe quel CVC."
+  },
+  "thanks": {
+    "title": "Merci d’avoir acheté Wakemint Pro",
+    "description": "Votre licence Wakemint Pro arrive par e-mail.",
+    "h1": "Merci !",
+    "p": "Votre clé de licence est en route vers votre boîte mail. Elle arrive généralement en moins d’une minute.",
+    "apps": "<strong>iPhone, iPad, version Mac App Store :</strong> ouvrez Wakemint, touchez Passer à Pro, puis <em>Acheté sur wakemint.app ? Restaurez-le ici</em>, et saisissez le même e-mail.",
+    "direct": "<strong>Version Mac de ce site :</strong> collez la clé dans Réglages, Licence.",
+    "help": "Pas d’e-mail après quelques minutes ? Vérifiez vos indésirables, ou écrivez à <a href=\"mailto:{email}\">{email}</a>."
+  },
+  "restore": {
+    "title": "Activer Wakemint Pro",
+    "description": "Ouvre Wakemint pour activer Pro sur cet appareil.",
+    "h1": "Activer Wakemint Pro",
+    "p": "Si Wakemint ne s’est pas ouverte toute seule, ouvrez-la d’ici sur l’appareil où vous avez demandé le lien.",
+    "open": "Ouvrir Wakemint",
+    "small": "Le lien ne fonctionne qu’une fois, pendant 15 minutes. S’il a expiré, demandez-en un nouveau dans Wakemint : Passer à Pro, <em>Acheté sur wakemint.app ? Restaurez-le ici</em>."
+  }
+}
