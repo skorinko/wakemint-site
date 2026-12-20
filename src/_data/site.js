@@ -7,7 +7,8 @@ const appcast = readFileSync(new URL("../../appcast.xml", import.meta.url), "utf
 const latest = appcast.match(/<item>[\s\S]*?<sparkle:shortVersionString>([^<]+)<[\s\S]*?<\/item>/);
 const latestDate = appcast.match(/<item>[\s\S]*?<pubDate>([^<]+)</);
 
-// The site's languages: the app's eleven. `paddle` is Paddle checkout's locale code; `og` the
+// The site's languages: the app's eleven. `paddle` is Paddle checkout's locale code (Paddle has
+// no Traditional Chinese, so that page opens checkout in Simplified, as Mailkin's does); `og` the
 // Open Graph locale. English has no prefix; the others live under /<code>/.
 const locales = [
   { code: "en", prefix: "", hreflang: "en", og: "en_US", name: "English", paddle: "en" },
@@ -20,7 +21,7 @@ const locales = [
   { code: "pt-br", prefix: "/pt-br", hreflang: "pt-BR", og: "pt_BR", name: "Português (Brasil)", paddle: "pt" },
   { code: "pt-pt", prefix: "/pt-pt", hreflang: "pt-PT", og: "pt_PT", name: "Português (Portugal)", paddle: "pt" },
   { code: "zh-hans", prefix: "/zh-hans", hreflang: "zh-Hans", og: "zh_CN", name: "简体中文", paddle: "zh-Hans" },
-  { code: "zh-hant", prefix: "/zh-hant", hreflang: "zh-Hant", og: "zh_TW", name: "繁體中文", paddle: "zh-Hant" },
+  { code: "zh-hant", prefix: "/zh-hant", hreflang: "zh-Hant", og: "zh_TW", name: "繁體中文", paddle: "zh-Hans" },
 ];
 
 export default {

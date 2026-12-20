@@ -2,8 +2,19 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["82549G4XPG.app.wakemint.Wakemint"],
-        "components": [{ "/": "/pro/restore*", "comment": "Email sign-in links for Pro bought on wakemint.app" }]
+        "appIDs": [
+          "82549G4XPG.app.wakemint.Wakemint"
+        ],
+        "components": [
+          {
+            "/": "/pro/restore*",
+            "comment": "Email sign-in links for Pro bought on wakemint.app"
+          },
+          {
+            "/": "/*/pro/restore*",
+            "comment": "The same, in the site's other languages"
+          }
+        ]
       }
     ]
   }
