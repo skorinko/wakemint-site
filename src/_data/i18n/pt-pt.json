@@ -45,7 +45,7 @@
       ],
       [
         "Privado por natureza",
-        "A sua chave fica no Porta-chaves e a app fala diretamente com o Paddle. Sem análises, sem rastreio."
+        "A sua chave fica no Porta-chaves e a app fala diretamente com o Paddle. Sem anúncios nem rastreio: apenas estatísticas de utilização anónimas, que pode desativar."
       ],
       [
         "Mac, iPhone e iPad",
@@ -114,7 +114,7 @@
       ],
       [
         "O Wakemint envia os meus dados para algum lado?",
-        "Não. O Wakemint fala com a API do Paddle diretamente a partir do seu dispositivo com a sua própria chave, e a app não envia análises. Se ativar os alertas em tempo real (Pro), um webhook na sua conta do Paddle envia cada evento ao relay do Wakemint, que o transforma numa notificação e guarda apenas os endereços push dos seus dispositivos. A <a href=\"/privacy/\">política de privacidade</a> (em inglês) tem os detalhes."
+        "Os seus dados do Paddle, não. O Wakemint fala com a API do Paddle diretamente a partir do seu dispositivo com a sua própria chave, e o programador nunca vê os seus dados do Paddle nem a sua chave. A app envia estatísticas de utilização anónimas (as funcionalidades usadas, nunca os seus dados), que pode desativar nas Definições. Se ativar os alertas em tempo real (Pro), um webhook na sua conta do Paddle envia cada evento ao relay do Wakemint, que o transforma numa notificação e guarda apenas os endereços push dos seus dispositivos. A <a href=\"/privacy/\">política de privacidade</a> (em inglês) tem os detalhes."
       ],
       [
         "Que tipo de chave de API do Paddle é necessária?",

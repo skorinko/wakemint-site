@@ -45,7 +45,7 @@
       ],
       [
         "Private by design",
-        "Your key stays in your Keychain and the app talks to Paddle directly. No analytics, no tracking."
+        "Your key stays in your Keychain and the app talks to Paddle directly. No ads, no tracking: only anonymous usage statistics, which you can turn off."
       ],
       [
         "Mac, iPhone and iPad",
@@ -114,7 +114,7 @@
       ],
       [
         "Does Wakemint send my data anywhere?",
-        "No. Wakemint talks to Paddle's API directly from your device with your own key, and the app sends no analytics. If you turn on real-time alerts (Pro), a webhook in your Paddle account sends each event to Wakemint's relay, which turns it into a notification and keeps only your devices' push addresses. The <a href=\"/privacy/\">privacy policy</a> has the details."
+        "Your Paddle data doesn't. Wakemint talks to Paddle's API directly from your device with your own key, and the developer never sees your Paddle data or your key. The app sends anonymous usage statistics (which features are used, never your data), and you can turn them off in Settings. If you turn on real-time alerts (Pro), a webhook in your Paddle account sends each event to Wakemint's relay, which turns it into a notification and keeps only your devices' push addresses. The <a href=\"/privacy/\">privacy policy</a> has the details."
       ],
       [
         "What kind of Paddle API key does it need?",

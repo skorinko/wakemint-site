@@ -45,7 +45,7 @@
       ],
       [
         "Privat von Grund auf",
-        "Dein Schlüssel bleibt in deinem Schlüsselbund, und die App spricht direkt mit Paddle. Keine Analyse, kein Tracking."
+        "Dein Schlüssel bleibt in deinem Schlüsselbund, und die App spricht direkt mit Paddle. Keine Werbung, kein Tracking: nur anonyme Nutzungsstatistiken, die du ausschalten kannst."
       ],
       [
         "Mac, iPhone und iPad",
@@ -114,7 +114,7 @@
       ],
       [
         "Schickt Wakemint meine Daten irgendwohin?",
-        "Nein. Wakemint spricht direkt von deinem Gerät mit deinem eigenen Schlüssel mit der API von Paddle, und die App sendet keine Analysedaten. Wenn du Echtzeit-Mitteilungen einschaltest (Pro), schickt ein Webhook in deinem Paddle-Konto jedes Ereignis an das Relay von Wakemint, das daraus eine Mitteilung macht und nur die Push-Adressen deiner Geräte speichert. Die <a href=\"/privacy/\">Datenschutzerklärung</a> (auf Englisch) hat die Details."
+        "Deine Paddle-Daten nicht. Wakemint spricht direkt von deinem Gerät mit deinem eigenen Schlüssel mit der API von Paddle, und der Entwickler sieht nie deine Paddle-Daten oder deinen Schlüssel. Die App sendet anonyme Nutzungsstatistiken (welche Funktionen genutzt werden, nie deine Daten), die du in den Einstellungen ausschalten kannst. Wenn du Echtzeit-Mitteilungen einschaltest (Pro), schickt ein Webhook in deinem Paddle-Konto jedes Ereignis an das Relay von Wakemint, das daraus eine Mitteilung macht und nur die Push-Adressen deiner Geräte speichert. Die <a href=\"/privacy/\">Datenschutzerklärung</a> (auf Englisch) hat die Details."
       ],
       [
         "Welchen Paddle-API-Schlüssel braucht es?",
