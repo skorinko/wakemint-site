@@ -8,6 +8,46 @@
         <description>Wakemint for Mac updates</description>
         <language>en</language>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Mon, 21 Dec 2026 12:38:34 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>.sparkle-installed-version, .sparkle-installed-version ~ * { display: none; } h3 { margin: 1em 0 0.3em; } h3:first-of-type { margin-top: 0; } ul { margin-top: 0; }</style>
+<h3>1.0.0</h3>
+<ul>
+  <li>Updates now check by themselves, and the update window lists what changed in every version you skipped.</li>
+  <li>Widgets stay up to date for shops with years of sales, and use far less memory.</li>
+  <li>Easier to use with VoiceOver and large text: bigger tap targets, clearer labels and readable links in every look.</li>
+  <li>The demo shop has sales today, so Today shows what Wakemint looks like on a busy day.</li>
+</ul>
+<span data-sparkle-version="6"></span>
+<h3>0.1.3</h3>
+<ul>
+  <li>Wakemint now speaks ten more languages: German, Spanish, French, Italian, Japanese, Korean, Portuguese (Brazil and Portugal) and Chinese (Simplified and Traditional).</li>
+  <li>Wakemint Pro is here.</li>
+  <li>Sales show card, address and invoice details.</li>
+  <li>A new Customers tab.</li>
+</ul>
+<span data-sparkle-version="5"></span>
+<h3>0.1.2</h3>
+<ul>
+  <li>Real-time sale alerts on your Mac and iPhone.</li>
+  <li>New widgets, a sale chime and a milestone celebration.</li>
+  <li>The app icon can follow your theme.</li>
+</ul>
+<span data-sparkle-version="4"></span>
+<h3>0.1.1</h3>
+<ul>
+  <li>The Mac app no longer forgets its cached data and settings each time it quits.</li>
+</ul>
+<span data-sparkle-version="3"></span>
+<h3>0.1.0</h3>
+<p>The first release of Wakemint for Mac: today's Paddle revenue in the menu bar, sale alerts, revenue, MRR, subscribers, refunds and top products, and desktop widgets.</p>
+]]></description>
+            <enclosure url="https://downloads.wakemint.app/Wakemint-1.0.0.dmg" length="9779939" type="application/octet-stream" sparkle:edSignature="qRjJXqYby1mYuYIjF9VLY31rKpW+1DHNnrfavRBAfbIIL3OwHmwPR3TYfdlrjJGvqqQFJduxS5eBlx63cB67Bw=="/>
+        </item>
+        <item>
             <title>Version 0.1.3</title>
             <description><![CDATA[<p>Wakemint now speaks ten more languages: German, Spanish, French, Italian, Japanese, Korean, Brazilian and European Portuguese, and Simplified and Traditional Chinese. Wakemint Pro is here, sales show card, address and invoice details, and there's a new Customers tab.</p>]]></description>
             <pubDate>Sun, 20 Dec 2026 20:50:55 +0100</pubDate>
