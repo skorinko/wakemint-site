@@ -8,6 +8,76 @@
         <description>Wakemint for Mac updates</description>
         <language>en</language>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Wed, 23 Dec 2026 17:10:29 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>.sparkle-installed-version, .sparkle-installed-version ~ * { display: none; } h3 { margin: 1em 0 0.3em; } h3:first-of-type { margin-top: 0; } ul { margin-top: 0; }</style>
+<h3>1.0.3</h3>
+<ul>
+  <li>The whole window now follows your look, with no light parts left in a dark one or the other way round.</li>
+  <li>Daybreak's lists and details are easy to read at dawn and dusk.</li>
+  <li>The Wakemint Pro window uses your look too.</li>
+  <li>Charts stay still while you move along them to read a value.</li>
+  <li>On the Mac, the window is always wide enough to show all of Explore's tabs.</li>
+  <li>Choosing Daybreak during setup no longer takes you back to the start.</li>
+</ul>
+<span data-sparkle-version="9"></span>
+<h3>1.0.2</h3>
+<ul>
+  <li>Widgets fetch new sales by themselves, even when Wakemint is closed.</li>
+  <li>Choose how often Wakemint refreshes in Settings: from every minute to every hour with Pro, every hour on Free.</li>
+  <li>Show or hide the menu bar icon. Closing the window also removes Wakemint from the Dock, and it starts quietly in the menu bar when you log in.</li>
+  <li>With several accounts, switch between them from the shop name in the sidebar.</li>
+  <li>Empty lists explain what will appear there, and a day without sales yet shows when the first one usually comes.</li>
+  <li>Products show what each one earned in the last 30 days.</li>
+  <li>Text stays readable when you switch looks quickly.</li>
+</ul>
+<span data-sparkle-version="8"></span>
+<h3>1.0.1</h3>
+<ul>
+  <li>Paddle keys work again on older macOS and iOS versions.</li>
+  <li>The period buttons now say This month and This year.</li>
+  <li>Widgets switch to a new look right away, background included.</li>
+  <li>A calmer Mint look, with clearer icons in Activity.</li>
+  <li>Customers show their name above their email.</li>
+</ul>
+<span data-sparkle-version="7"></span>
+<h3>1.0.0</h3>
+<ul>
+  <li>Updates now check by themselves, and the update window lists what changed in every version you skipped.</li>
+  <li>Widgets stay up to date for shops with years of sales, and use far less memory.</li>
+  <li>Easier to use with VoiceOver and large text: bigger tap targets, clearer labels and readable links in every look.</li>
+  <li>The demo shop has sales today, so Today shows what Wakemint looks like on a busy day.</li>
+</ul>
+<span data-sparkle-version="6"></span>
+<h3>0.1.3</h3>
+<ul>
+  <li>Wakemint now speaks ten more languages: German, Spanish, French, Italian, Japanese, Korean, Portuguese (Brazil and Portugal) and Chinese (Simplified and Traditional).</li>
+  <li>Wakemint Pro is here.</li>
+  <li>Sales show card, address and invoice details.</li>
+  <li>A new Customers tab.</li>
+</ul>
+<span data-sparkle-version="5"></span>
+<h3>0.1.2</h3>
+<ul>
+  <li>Real-time sale alerts on your Mac and iPhone.</li>
+  <li>New widgets, a sale chime and a milestone celebration.</li>
+  <li>The app icon can follow your theme.</li>
+</ul>
+<span data-sparkle-version="4"></span>
+<h3>0.1.1</h3>
+<ul>
+  <li>The Mac app no longer forgets its cached data and settings each time it quits.</li>
+</ul>
+<span data-sparkle-version="3"></span>
+<h3>0.1.0</h3>
+<p>The first release of Wakemint for Mac: today's Paddle revenue in the menu bar, sale alerts, revenue, MRR, subscribers, refunds and top products, and desktop widgets.</p>
+]]></description>
+            <enclosure url="https://downloads.wakemint.app/Wakemint-1.0.3.dmg" length="10577367" type="application/octet-stream" sparkle:edSignature="y/miVlkWklityEqmQzMFlhS8Vdym9+8YWnqpjbnDp43yh+L+Y9LrI4pLgJ4hoCAKWFfLETIZvMHHgV+D+yLxDQ=="/>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Tue, 22 Dec 2026 16:21:23 +0100</pubDate>
             <sparkle:version>9</sparkle:version>
